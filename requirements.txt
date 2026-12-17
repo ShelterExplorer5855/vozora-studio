@@ -1,0 +1,6 @@
+# Dependencias de producción para Google Colab (entorno principal con GPU CUDA)
+# OmniVoice se instala desde GitHub en el cuaderno Colab:
+#   pip install -q git+https://github.com/k2-fsa/OmniVoice.git
+gradio>=4.0
+numpy>=1.24
+soundfile>=0.12
